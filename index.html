@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link href="bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="images/icon.jpg" />
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    [id] {
+      scroll-margin-top: 100px;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .nav-link {
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #ffc107 !important;
+    }
+
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: #ffc107;
+      opacity: 0;
+      transition: width 0.3s, opacity 0.3s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+      opacity: 1;
+    }
+
+    .hero .btn-danger {
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .hero .btn-danger:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .card {
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .card-img-top {
+      transition: transform 0.3s;
+    }
+
+    .card:hover .card-img-top {
+      transform: scale(1.05);
+    }
+
+    .card-body .btn {
+      transition: transform 0.2s, background-color 0.2s;
+    }
+
+    .card-body .btn:hover {
+      transform: scale(1.05);
+      background-color: #0056b3;
+    }
+
+    #contact .btn {
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    #contact .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#"><img src="images/profile.jpg" alt="Profile"
+          style="height:100px;width:100px;border-radius:50%;margin-left:10px;" /></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#skills">Skills</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">Projects</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#snake">Snake game</a></li>
+              <li><a class="dropdown-item" href="#TextUtils">TextUtils</a></li>
+              <li><a class="dropdown-item" href="#bus">Bus Reservation</a></li>
+              <li><a class="dropdown-item" href="#uni">University Portal</a></li>
+              <li><a class="dropdown-item" href="#SmartApply">Smart Apply</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-outline-light ms-3" href="#about">Learn more</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero py-5 mt-5 text-center bg-secondary">
+    <div class="container">
+      <h1 class="text-light">Hi! I am Zeeshan Nawaz</h1>
+      <p class="text-light"><strong>"Explore my portfolio to discover my projects and skills"</strong></p>
+      <a href="ZeeshanCV.pdf" download class="btn btn-danger mt-3 rounded-pill"><i class="fas fa-download"></i> Download
+        Resume</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <h2>About Me</h2>
+      <p>I am a BS Software Engineering student
+        at the University of Central Punjab,
+        Lahore, seeking to join a leading
+        software house to sharpen my skills in a
+        competitive environment. I stay updated
+        with emerging technologies and aim to
+        apply my knowledge to real-world
+        challenges. My goal is to grow as a
+        skilled software engineer by
+        contributing to impactful projects,
+        learning from industry professionals, and
+        continuously improving through
+        certifications and workshops</p>
+      <h2>Experience</h2>
+      <h6>Front-End web developer at
+        YoungDev:</h6>
+      <p>Completed a 4-week remote internship
+        focused on building responsive web
+        interfaces.</p>
+        <h6>Online Paid Projects:</h6>
+      <p>Delivered high-quality assignment based
+        freelance projects, meeting client
+        requirements and deadlines.</p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-5 bg-light">
+    <div class="container">
+      <h2>Programming Skills</h2>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar"
+          aria-valuenow="98" aria-valuemin="0" aria-valuemax="100" style="width: 98%;"><strong>HTML 98%</strong></div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar"
+          aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" style="width: 95%;"><strong>CSS 95%</strong></div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar"
+          aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"><strong>Bootstrap 90%</strong>
+        </div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar"
+          aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 85%;"><strong>C++ 85%</strong></div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar"
+          aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"><strong>Python / Flask
+            80%</strong>
+        </div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar"
+          aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"><strong>MERN Stack 80%</strong>
+        </div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar"
+          aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"><strong>MySQL 80%</strong>
+        </div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar"
+          aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%;"><strong>Java Script 75%</strong>
+        </div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar"
+          aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" style="width: 70%;"><strong>PHP 70%</strong></div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar"
+          aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" style="width: 65%;"><strong>Java 60%</strong></div>
+      </div>
+      <div class="progress mb-3">
+        <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar"
+          aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" style="width: 65%;"><strong>C 60%</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="row">
+        <!-- Project Card 1 -->
+        <div class="col-md-4 mb-4 d-flex">
+          <div class="card bg-light h-100" id="snake">
+            <img src="images/Game.jpg" class="card-img-top" alt="Snake Game" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Snake Game</h5>
+              <p class="card-text">Browser-based snake game with responsive design, smooth controls, and dynamic
+                difficulty.</p>
+              <a href="https://snake909.netlify.app/" class="btn btn-primary mt-auto rounded-pill">View</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project Card 2 -->
+        <div class="col-md-4 mb-4 d-flex">
+          <div class="card bg-light h-100" id="TextUtils">
+            <img src="images/TextUtilis.jpg" class="card-img-top" alt="TextUtils" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">TextUtils</h5>
+              <p class="card-text">React tool for text analysis: counts, conversions, and extra-space removal with dark
+                mode.</p>
+              <a href="https://text909.netlify.app/" class="btn btn-primary mt-auto rounded-pill">View</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project Card 3 -->
+        <div class="col-md-4 mb-4 d-flex">
+          <div class="card bg-light h-100" id="bus">
+            <img src="images/Bus-web.PNG" class="card-img-top" alt="Bus Reservation" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Bus Booking</h5>
+              <p class="card-text">Interactive Daewoo bus reservation site with form and printable ticket functionality.
+              </p>
+              <a href="https://bus909reservation.netlify.app/" class="btn btn-primary mt-auto rounded-pill">View</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project Card 4 -->
+        <div class="col-md-6 mb-4 d-flex">
+          <div class="card bg-light h-100" id="uni">
+            <img src="images/Uni-Web.PNG" class="card-img-top" alt="University Portal" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">University Portal</h5>
+              <p class="card-text">UCP Lahore site with Home, Departments, and student portal for assignment uploads.
+              </p>
+              <a href="https://ucp909website.netlify.app/" class="btn btn-primary mt-auto rounded-pill">View</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project Card 5 -->
+        <div class="col-md-6 mb-4 d-flex">
+          <div class="card bg-light h-100" id="SmartApply">
+            <img src="images/ResumeFiller.jpg" class="card-img-top" alt="Smart Apply" />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Smart Apply</h5>
+              <p class="card-text">Auto-fill job forms from resumes using parsing algorithms for speed and accuracy.</p>
+              <a href="https://resume-auto-filler-909.netlify.app/"
+                class="btn btn-primary mt-auto rounded-pill">View</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <form method="POST">
+        <div class="mb-3"><label>Name</label><input type="text" class="form-control" name="name" required /></div>
+        <div class="mb-3"><label>Email</label><input type="email" class="form-control" name="email" required /></div>
+        <div class="mb-3"><label>Message</label><textarea class="form-control" name="message" rows="3"
+            required></textarea></div>
+        <button type="submit" class="btn btn-primary rounded-pill"><i class="fas fa-paper-plane"></i> Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <div class="container">
+      <p>&copy; 2025/2026 M Zeeshan Nawaz Portfolio</p>
+      <p>Follow me:</p>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook fa-lg mx-2"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin fa-lg mx-2"></i></a>
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram fa-lg mx-2"></i></a>
+    </div>
+  </footer>
+  <script src="bootstrap.min.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+ .hero 
+    {
+      background: url('images/Background2') no-repeat center center;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center; 
+      text-align: center; 
+    }
+
+    #projects
+    {
+       background-color: whitesmoke;
+    }
+
+    #contact
+    {
+      background: url('images/Background') no-repeat center center;
+      background-size: cover;
+    }
+
+    #skills
+    {
+      background: url('images/Skills') no-repeat center center;
+      background-size: cover;
+    }
+    #about
+    {
+      background: url('images/Background3') no-repeat center center;
+      background-size: cover;
+    }
+
+    .hero h1 
+    {
+      font-size: 4rem;
+    }
+    .hero p 
+    {
+      font-size: 1.5rem;
+    }
+
+    .navbar .navbar-nav .nav-item a
+  {
+    padding: 15px;
+  }
+.navbar .navbar-nav .nav-btn
+  {
+    padding: 5px;
+  }
+
+    .progress-bar {
+        font-weight: bold;
+        text-align: center;
+        color: white;
+    }
